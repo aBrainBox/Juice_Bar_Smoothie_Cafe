@@ -48,11 +48,15 @@
                         "on-error-container": "var(--color-on-error-container)"
                     },
               "borderRadius": {
-                      "DEFAULT": "0.25rem",
-                      "lg": "0.5rem",
-                      "xl": "0.75rem",
-                      "full": "9999px"
-              },
+                        "DEFAULT": "0.5rem",
+                        "sm": "0.375rem",
+                        "md": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "2xl": "1.25rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
               "spacing": {
                       "margin-desktop": "48px",
                       "gutter": "24px",
@@ -260,7 +264,7 @@ html.dark {
 <div class="absolute bottom-[0%] -right-[10%] w-[40%] h-[60%] bg-surface-container-highest rounded-full blur-[120px] opacity-60"></div>
 </div>
 <div class="w-full max-w-md z-10">
-<div class="glass-panel rounded-xl shadow-xl p-8 relative overflow-hidden flex flex-col items-center">
+<div class="glass-panel rounded-2xl shadow-xl p-8 relative overflow-hidden flex flex-col items-center">
 <!-- Subtle inner glow -->
 <div class="absolute inset-0 bg-gradient-to-br from-white/40 dark:from-white/5 to-transparent pointer-events-none"></div>
 <div class="mb-8 text-center relative z-10 w-full">
@@ -275,7 +279,7 @@ html.dark {
 <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-outline">
 <span class="material-symbols-outlined" data-icon="mail">mail</span>
 </span>
-<input class="w-full pl-10 pr-4 py-3 rounded-lg border-2 border-outline-variant bg-transparent focus:border-secondary-container focus:ring-0 transition-colors font-body-md text-body-md outline-none" id="email" name="email" placeholder="Enter your email" type="email"/>
+<input class="w-full pl-10 pr-4 py-3 rounded-xl border-2 border-outline-variant bg-transparent focus:border-secondary-container focus:ring-0 transition-colors font-body-md text-body-md outline-none" id="email" name="email" placeholder="Enter your email" type="email"/>
 </div>
 </div>
 <div class="flex flex-col gap-2">
@@ -284,7 +288,7 @@ html.dark {
 <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-outline">
 <span class="material-symbols-outlined" data-icon="lock">lock</span>
 </span>
-<input class="w-full pl-10 pr-4 py-3 rounded-lg border-2 border-outline-variant bg-transparent focus:border-secondary-container focus:ring-0 transition-colors font-body-md text-body-md outline-none" id="password" name="password" placeholder="Enter your password" type="password"/>
+<input class="w-full pl-10 pr-4 py-3 rounded-xl border-2 border-outline-variant bg-transparent focus:border-secondary-container focus:ring-0 transition-colors font-body-md text-body-md outline-none" id="password" name="password" placeholder="Enter your password" type="password"/>
 </div>
 <div class="flex items-center justify-between mt-1">
 <label class="flex items-center gap-2 cursor-pointer select-none group" for="remember-me">
@@ -294,7 +298,7 @@ html.dark {
 <a class="font-label-md text-label-md text-primary hover:text-primary-fixed transition-colors" href="#">Forgot password?</a>
 </div>
 </div>
-<button class="w-full py-4 mt-2 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container hover:scale-[1.02] active:scale-95 transition-all duration-200 shadow-md" type="submit">
+<button class="w-full py-4 mt-2 bg-primary text-on-primary rounded-xl font-label-md text-label-md hover:bg-primary-container hover:scale-[1.02] active:scale-95 transition-all duration-200 shadow-md" type="submit">
                         Login
                     </button>
 <div class="text-center mt-4">
