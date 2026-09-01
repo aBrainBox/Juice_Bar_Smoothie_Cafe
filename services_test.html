@@ -104,6 +104,26 @@
         .soft-shadow {
             box-shadow: 0 4px 12px -4px rgba(27, 94, 32, 0.08);
         }
+
+        input[type="date"] {
+            color-scheme: light;
+        }
+        html.dark input[type="date"] {
+            color-scheme: dark;
+        }
+        input[type="date"]::-webkit-calendar-picker-indicator {
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 6px;
+            filter: invert(35%) sepia(80%) saturate(1000%) hue-rotate(115deg) brightness(95%);
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+        input[type="date"]::-webkit-calendar-picker-indicator:hover {
+            transform: scale(1.15);
+        }
+        html.dark input[type="date"]::-webkit-calendar-picker-indicator {
+            filter: invert(75%) sepia(80%) saturate(1000%) hue-rotate(85deg) brightness(120%);
+        }
     </style>
 <link href="logo.png" rel="icon" type="image/png"/>
 <style id="theme-vars">
@@ -308,7 +328,7 @@ ZestUp
 <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors duration-300">
 <span class="material-symbols-outlined text-[32px] text-primary group-hover:text-on-primary transition-colors duration-300">blender</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Fresh Cold-Pressed Juices</h3>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 min-h-[64px] flex items-center justify-center text-center">Fresh Cold-Pressed Juices</h3>
 <p class="font-body-md text-body-md text-on-surface-variant">Extracted daily from locally sourced, 100% organic produce to retain maximum nutrients and vibrant flavor profiles.</p>
 </div>
 <!-- Card 2 -->
@@ -316,7 +336,7 @@ ZestUp
 <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors duration-300">
 <span class="material-symbols-outlined text-[32px] text-primary group-hover:text-on-primary transition-colors duration-300">icecream</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Custom Smoothie Bowls</h3>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 min-h-[64px] flex items-center justify-center text-center">Custom Smoothie Bowls</h3>
 <p class="font-body-md text-body-md text-on-surface-variant">Thick, creamy blends topped with house-made granola, fresh berries, and superfood seeds. Built entirely to your taste.</p>
 </div>
 <!-- Card 3 -->
@@ -324,7 +344,7 @@ ZestUp
 <div class="w-20 h-20 rounded-full bg-white/10 flex items-center justify-center mb-8 backdrop-blur-sm">
 <span class="material-symbols-outlined text-[40px] text-on-primary">local_cafe</span>
 </div>
-<h3 class="font-headline-lg text-headline-lg mb-4">Office Catering</h3>
+<h3 class="font-headline-lg text-headline-lg mb-4 min-h-[64px] flex items-center justify-center text-center">Office Catering</h3>
 <p class="font-body-lg text-body-lg text-on-primary/90 mb-8">Boost team productivity and morale with our premium corporate wellness packages. Delivered fresh, directly to your boardroom.</p>
 <button class="mt-auto px-8 py-3 bg-secondary-container text-on-secondary-container font-label-md text-label-md rounded-xl hover:bg-secondary-fixed transition-colors">Inquire Now</button>
 </div>
@@ -333,7 +353,7 @@ ZestUp
 <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors duration-300">
 <span class="material-symbols-outlined text-[32px] text-primary group-hover:text-on-primary transition-colors duration-300">calendar_month</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Seasonal Menus</h3>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 min-h-[64px] flex items-center justify-center text-center">Seasonal Menus</h3>
 <p class="font-body-md text-body-md text-on-surface-variant">Rotating selections highlighting the peak flavors and nutritional benefits of the current harvest season.</p>
 </div>
 <!-- Card 5 -->
@@ -341,7 +361,7 @@ ZestUp
 <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors duration-300">
 <span class="material-symbols-outlined text-[32px] text-primary group-hover:text-on-primary transition-colors duration-300">celebration</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Event Packages</h3>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 min-h-[64px] flex items-center justify-center text-center">Event Packages</h3>
 <p class="font-body-md text-body-md text-on-surface-variant">Elevate your next gathering with bespoke juice bars, mini-bowls, and holistic wellness shots for your guests.</p>
 </div>
 <!-- Card 6 -->
@@ -349,7 +369,7 @@ ZestUp
 <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors duration-300">
 <span class="material-symbols-outlined text-[32px] text-primary group-hover:text-on-primary transition-colors duration-300">local_shipping</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Delivery &amp; Pickup</h3>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 min-h-[64px] flex items-center justify-center text-center">Delivery &amp; Pickup</h3>
 <p class="font-body-md text-body-md text-on-surface-variant max-w-lg">Seamless online ordering for rapid in-store pickup or reliable local delivery. Your daily dose of wellness, on your schedule.</p>
 </div>
 </div>
@@ -397,7 +417,7 @@ ZestUp
 <!-- Date -->
 <div>
 <label class="block font-label-md text-label-md text-on-surface mb-2" for="date">Preferred Date</label>
-<input class="w-full rounded-xl border-2 border-outline-variant bg-transparent px-4 py-3 font-body-md text-body-md text-on-surface focus:border-secondary-container focus:ring-0 transition-colors text-on-surface-variant" id="date" type="date"/>
+<input class="w-full rounded-xl border-2 border-outline-variant bg-surface dark:bg-surface-container-highest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-0 transition-colors shadow-sm cursor-pointer" id="date" type="date"/>
 </div>
 </div>
 <!-- Dietary Requirements -->
@@ -449,7 +469,7 @@ ZestUp
 <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6">
 <span class="material-symbols-outlined text-[32px] text-primary">psychiatry</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Nutrition 101</h3>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 min-h-[64px] flex items-center justify-center text-center">Nutrition 101</h3>
 <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Learn the basics of building a balanced, nutrient-dense diet to fuel your daily life.</p>
 <button class="px-6 py-2 border-2 border-primary text-primary font-label-md text-label-md rounded-xl hover:bg-primary hover:text-on-primary transition-colors">Learn More</button>
 </div>
@@ -458,7 +478,7 @@ ZestUp
 <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6">
 <span class="material-symbols-outlined text-[32px] text-primary">experiment</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Juice Cleansing Masterclass</h3>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 min-h-[64px] flex items-center justify-center text-center">Juice Cleansing Masterclass</h3>
 <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Discover the safe and effective ways to detoxify your body using cold-pressed juices.</p>
 <button class="px-6 py-2 border-2 border-primary text-primary font-label-md text-label-md rounded-xl hover:bg-primary hover:text-on-primary transition-colors">Learn More</button>
 </div>
@@ -467,7 +487,7 @@ ZestUp
 <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6">
 <span class="material-symbols-outlined text-[32px] text-primary">self_improvement</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Mindful Morning Rituals</h3>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 min-h-[64px] flex items-center justify-center text-center">Mindful Morning Rituals</h3>
 <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Cultivate a morning routine that sets a positive tone for the rest of your day.</p>
 <button class="px-6 py-2 border-2 border-primary text-primary font-label-md text-label-md rounded-xl hover:bg-primary hover:text-on-primary transition-colors">Learn More</button>
 </div>
@@ -563,10 +583,7 @@ ZestUp
 <!-- Footer -->
 <footer class="bg-surface-container-low border-t border-outline-variant w-full py-section-gap px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto text-center">
 <div class="col-span-1 md:col-span-4 mb-8 flex justify-center">
-<div class="font-headline-md text-headline-md font-bold text-primary flex items-center justify-center gap-2">
-<span class="material-symbols-outlined icon-fill">local_drink</span>
-                ZestUp
-            </div>
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2 mb-4 hover:scale-105 transition-transform duration-200" href="index.html"><img alt="ZestUp Logo" class="h-8 md:h-10 w-auto object-contain" src="logo.png"/></a>
 </div>
 <div class="flex flex-col gap-4 items-center">
 <a class="text-primary font-bold font-label-md text-label-md hover:translate-y-[-2px] duration-200 transition-transform" href="about.html">Home 2</a><a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md hover:translate-y-[-2px] duration-200" href="menu.html">Menu</a>

@@ -162,7 +162,7 @@
             margin-bottom: 24px;
         }
         .image-overlay {
-            background: linear-gradient(to top, rgba(0,69,13,0.8) 0%, transparent 100%);
+            background: linear-gradient(to top, rgba(4, 47, 30, 0.92) 0%, rgba(6, 78, 59, 0.5) 65%, transparent 100%);
             opacity: 0;
             transition: opacity 0.3s ease;
         }
@@ -288,10 +288,7 @@ html.dark {
 <body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col">
 <!-- TopNavBar (Desktop) -->
 <nav id="main-nav" data-page="gallery" class="hidden lg:flex bg-surface dark:bg-background fixed top-0 left-0 w-full z-50 justify-between items-center px-margin-desktop h-20 bg-surface/90 dark:bg-background/90 backdrop-blur-md shadow-sm docked full-width top-0">
-<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary flex items-center gap-2 no-underline hover:scale-105 transition-transform duration-200">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
-            ZestUp
-        </a>
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary flex items-center gap-2 no-underline hover:scale-105 transition-transform duration-200"><img src="logo.png" alt="ZestUp Logo" class="h-8 md:h-10 w-auto object-contain"/></a>
 <ul class="flex items-center gap-gutter font-label-md text-label-md">
 <li><a class="nav-link text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors hover:scale-105 duration-200 block py-2" href="index.html">Home</a></li><li><a class="nav-link text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors hover:scale-105 duration-200 block py-2" href="about.html">Home 2</a></li>
 <li><a class="nav-link text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors hover:scale-105 duration-200 block py-2" href="menu.html">Menu</a></li>
@@ -313,10 +310,7 @@ html.dark {
 </nav>
 <!-- Mobile Header (Trigger for SideNav) -->
 <header id="mobile-header" class="lg:hidden fixed top-0 left-0 w-full z-40 bg-surface/90 backdrop-blur-md shadow-sm h-16 flex items-center justify-between px-margin-mobile">
-<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary flex items-center gap-2 no-underline hover:scale-105 transition-transform duration-200">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
-ZestUp
-</a>
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary flex items-center gap-2 no-underline hover:scale-105 transition-transform duration-200"><img src="logo.png" alt="ZestUp Logo" class="h-8 md:h-10 w-auto object-contain"/></a>
 <div class="flex items-center gap-2">
 
 <button class="text-primary p-2" id="mobile-menu-btn">
@@ -328,10 +322,7 @@ ZestUp
 <aside class="fixed inset-y-0 right-0 z-[60] flex flex-col bg-surface-container-highest dark:bg-inverse-surface shadow-2xl docked full-height right-0 w-80 transform translate-x-full Slide from right transition-transform duration-300 ease-in-out" id="sidenav">
 <div class="p-6 flex justify-between items-center border-b border-outline-variant/30">
 <div>
-<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary flex items-center gap-2 no-underline hover:scale-105 transition-transform duration-200">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
-ZestUp
-</a>
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary flex items-center gap-2 no-underline hover:scale-105 transition-transform duration-200"><img src="logo.png" alt="ZestUp Logo" class="h-8 md:h-10 w-auto object-contain"/></a>
 <p class="font-body-md text-body-md text-on-surface-variant mt-1">Freshly Squeezed Daily</p>
 </div>
 <button class="text-on-surface-variant p-2 hover:bg-surface-variant rounded-full transition-colors" id="close-menu-btn">
@@ -409,48 +400,48 @@ ZestUp
 <div class="masonry-item relative rounded-xl overflow-hidden cursor-pointer group" onclick="openLightbox(this)">
 <img class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="A close-up shot of a vibrant acai smoothie bowl topped with fresh strawberries, blueberries, kiwi, and chia seeds. The lighting is bright and natural, highlighting the rich, organic textures. The setting is a clean, modern cafe table, emphasizing a fresh, healthy, and premium aesthetic." src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?q=80&w=800"/>
 <div class="image-overlay absolute inset-0 flex flex-col justify-end p-6">
-<h3 class="font-headline-md text-headline-md text-on-primary">Berry Bliss Bowl</h3>
-<p class="font-body-md text-body-md text-surface-bright">Organic Acai Base</p>
+<h3 class="font-headline-md text-headline-md text-white font-bold mb-1 drop-shadow-md">Berry Bliss Bowl</h3>
+<p class="font-body-md text-body-md text-emerald-100/90 font-medium drop-shadow-sm">Organic Acai Base</p>
 </div>
 </div>
 <!-- Gallery Item 2 -->
 <div class="masonry-item relative rounded-xl overflow-hidden cursor-pointer group" onclick="openLightbox(this)">
 <img class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="An elegant, tall glass being filled with a bright, luminous green detox juice. The pour is captured mid-air, creating dynamic fluid motion. The background is softly blurred, focusing on the fresh ingredients like kale, green apple, and cucumber arranged aesthetically nearby. Bright, natural lighting." src="https://images.unsplash.com/photo-1556881286-fc6915169721?q=80&w=800"/>
 <div class="image-overlay absolute inset-0 flex flex-col justify-end p-6">
-<h3 class="font-headline-md text-headline-md text-on-primary">Green Detox Pour</h3>
-<p class="font-body-md text-body-md text-surface-bright">Cold-Pressed Excellence</p>
+<h3 class="font-headline-md text-headline-md text-white font-bold mb-1 drop-shadow-md">Green Detox Pour</h3>
+<p class="font-body-md text-body-md text-emerald-100/90 font-medium drop-shadow-sm">Cold-Pressed Excellence</p>
 </div>
 </div>
 <!-- Gallery Item 3 -->
 <div class="masonry-item relative rounded-xl overflow-hidden cursor-pointer group" onclick="openLightbox(this)">
 <img class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="A wide angle shot of a modern, premium juice bar cafe interior. The space features abundant natural light, minimalist wooden furniture, and lush green hanging plants. The aesthetic is clean, bright, and organic, embodying a high-end wellness environment." src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=800"/>
 <div class="image-overlay absolute inset-0 flex flex-col justify-end p-6">
-<h3 class="font-headline-md text-headline-md text-on-primary">Our Cafe Ambience</h3>
-<p class="font-body-md text-body-md text-surface-bright">A Space for Wellness</p>
+<h3 class="font-headline-md text-headline-md text-white font-bold mb-1 drop-shadow-md">Our Cafe Ambience</h3>
+<p class="font-body-md text-body-md text-emerald-100/90 font-medium drop-shadow-sm">A Space for Wellness</p>
 </div>
 </div>
 <!-- Gallery Item 4 -->
 <div class="masonry-item relative rounded-xl overflow-hidden cursor-pointer group" onclick="openLightbox(this)">
 <img class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="A vibrant display of assorted tropical fruits including dragon fruit, mango, and pineapple, arranged neatly on a white marble countertop. The lighting is crisp and even, highlighting the vivid natural colors and textures. Represents raw, premium organic ingredients." src="https://images.unsplash.com/photo-1493770348161-369560ae357d?q=80&w=800"/>
 <div class="image-overlay absolute inset-0 flex flex-col justify-end p-6">
-<h3 class="font-headline-md text-headline-md text-on-primary">Fresh Ingredients</h3>
-<p class="font-body-md text-body-md text-surface-bright">Locally Sourced Organic</p>
+<h3 class="font-headline-md text-headline-md text-white font-bold mb-1 drop-shadow-md">Fresh Ingredients</h3>
+<p class="font-body-md text-body-md text-emerald-100/90 font-medium drop-shadow-sm">Locally Sourced Organic</p>
 </div>
 </div>
 <!-- Gallery Item 5 -->
 <div class="masonry-item relative rounded-xl overflow-hidden cursor-pointer group" onclick="openLightbox(this)">
 <img class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="A beautifully styled flat lay featuring three distinct colorful smoothies in glass bottles: one bright red, one sunny yellow, and one deep green. They are surrounded by scattered matching ingredients on a clean white background. High-key, natural lighting, modern aesthetic." src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=800"/>
 <div class="image-overlay absolute inset-0 flex flex-col justify-end p-6">
-<h3 class="font-headline-md text-headline-md text-on-primary">Signature Blends</h3>
-<p class="font-body-md text-body-md text-surface-bright">The Cleanse Collection</p>
+<h3 class="font-headline-md text-headline-md text-white font-bold mb-1 drop-shadow-md">Signature Blends</h3>
+<p class="font-body-md text-body-md text-emerald-100/90 font-medium drop-shadow-sm">The Cleanse Collection</p>
 </div>
 </div>
 <!-- Gallery Item 6 -->
 <div class="masonry-item relative rounded-xl overflow-hidden cursor-pointer group" onclick="openLightbox(this)">
 <img class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="A close up of a barista's hands carefully garnishing a tropical smoothie with a sprig of fresh mint and a slice of lime. The focus is tight on the action, showing precision and care. The background is a soft, blurred modern cafe setting." src="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=800"/>
 <div class="image-overlay absolute inset-0 flex flex-col justify-end p-6">
-<h3 class="font-headline-md text-headline-md text-on-primary">Crafted with Care</h3>
-<p class="font-body-md text-body-md text-surface-bright">Artisan Preparation</p>
+<h3 class="font-headline-md text-headline-md text-white font-bold mb-1 drop-shadow-md">Crafted with Care</h3>
+<p class="font-body-md text-body-md text-emerald-100/90 font-medium drop-shadow-sm">Artisan Preparation</p>
 </div>
 </div>
 </div>
